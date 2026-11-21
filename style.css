@@ -2821,3 +2821,89 @@ img { height: auto; }
 .factory-images.facility-day-night img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: #f0ede7; border-radius: 0; box-shadow: none; }
 .facility-day-night figcaption { color: #766447; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; padding-top: .9rem; }
 @media (max-width: 600px) { .factory-images.facility-day-night { grid-template-columns: 1fr; } }
+
+/* About page introduction and founder story */
+.about {
+  padding-block: clamp(2.5rem, 5vw, 5rem);
+  background: #fbf8f3;
+}
+
+.about h1 {
+  max-width: 24ch;
+  margin-inline: auto;
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.about h1::after {
+  content: '';
+  display: block;
+  width: 4rem;
+  height: 2px;
+  margin: 1.25rem auto 1.5rem;
+  background: var(--color-accent);
+}
+
+.about .about-intro {
+  max-width: 66ch;
+  margin-inline: auto;
+  font-size: clamp(1rem, 1.45vw, 1.125rem);
+  line-height: 1.8;
+  text-align: center;
+}
+
+.about-story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: clamp(1.5rem, 4vw, 3.75rem);
+  max-width: 68rem;
+  margin: clamp(2.25rem, 5vw, 4rem) auto 0;
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+  border-top: 1px solid #e4d8c3;
+}
+
+.about-heritage-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 0.375rem;
+}
+
+.about-story-copy h2 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.2;
+  text-align: left;
+}
+
+.about-story-copy h2::after {
+  content: none;
+}
+
+.about-story-copy p {
+  max-width: 66ch;
+  line-height: 1.8;
+}
+
+.about-story-copy p + p {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 760px) {
+  .about-story-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .about-heritage-image {
+    aspect-ratio: 3 / 2;
+  }
+
+  .about .about-intro {
+    text-align: left;
+  }
+}
