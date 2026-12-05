@@ -3,161 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Azza Jewels | Bracelets</title>
+  <title>Azza Jewels | Bangle Collection</title>
   <link rel="icon" href="../images/logo.png" type="image/png"/>
-  <link rel="stylesheet" href="../style.css?v=7"/>
-  <style>
-    .gallery-item {
-      position: relative;
-      cursor: pointer;
-      overflow: hidden;
-      border-radius: 8px;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-      background: #f8f8f8;
-    }
-
-    .gallery-item:hover {
-      transform: scale(1.05);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-    }
-
-    .gallery-item img {
-      width: 100%;
-      height: 300px;
-      object-fit: contain;
-      object-position: center;
-      background: white;
-      transition: transform 0.3s ease;
-    }
-
-    .gallery-item:hover img {
-      transform: scale(1.1);
-    }
-
-    .gallery-item::after {
-      content: '🔍';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      font-size: 2rem;
-      color: white;
-      background: rgba(0,0,0,0.6);
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-
-    .gallery-item:hover::after {
-      opacity: 1;
-    }
-
-    .modal {
-      display: none;
-      position: fixed;
-      z-index: 1000;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0,0,0,0.9);
-      animation: fadeIn 0.3s ease;
-    }
-
-    .modal.active {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    .modal-content {
-      max-width: 90%;
-      max-height: 90%;
-      object-fit: contain;
-      border-radius: 8px;
-      animation: zoomIn 0.3s ease;
-    }
-
-    @keyframes zoomIn {
-      from { transform: scale(0.3); }
-      to { transform: scale(1); }
-    }
-
-    .close {
-      position: absolute;
-      top: 20px;
-      right: 35px;
-      color: white;
-      font-size: 40px;
-      font-weight: bold;
-      cursor: pointer;
-      z-index: 1001;
-      transition: color 0.3s ease;
-    }
-
-    .close:hover {
-      color: #ccc;
-    }
-
-    .nav-arrow {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      color: white;
-      font-size: 30px;
-      font-weight: bold;
-      cursor: pointer;
-      background: rgba(0,0,0,0.5);
-      padding: 10px 15px;
-      border-radius: 50%;
-      transition: background 0.3s ease;
-      user-select: none;
-    }
-
-    .nav-arrow:hover {
-      background: rgba(0,0,0,0.8);
-    }
-
-    .prev { left: 20px; }
-    .next { right: 20px; }
-
-    .image-counter {
-      position: absolute;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: white;
-      background: rgba(0,0,0,0.6);
-      padding: 8px 16px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
-
-    @media (max-width: 768px) {
-      .gallery-item img { height: 250px; }
-      .close { top: 10px; right: 20px; font-size: 30px; }
-      .nav-arrow { font-size: 24px; padding: 8px 12px; }
-      .prev { left: 10px; }
-      .next { right: 10px; }
-    }
-  </style>
-  <meta name="description" content="Explore the Azza Jewels bracelets collection: gold jewellery crafted with care in Oman. Contact our team for product and manufacturing enquiries." />
+  <link rel="stylesheet" href="../style.css?v=10"/>
+  <meta name="description" content="Explore the Azza Jewels bangle collection: gold jewellery crafted with care in Oman. Contact our team for product and manufacturing enquiries." />
   <link rel="canonical" href="https://azzajewels.com/collections/bracelets.html" />
-  <meta property="og:title" content="Azza Jewels | Bracelets" />
-  <meta property="og:description" content="Explore the Azza Jewels bracelets collection: gold jewellery crafted with care in Oman. Contact our team for product and manufacturing enquiries." />
+  <meta property="og:title" content="Azza Jewels | Bangle Collection" />
+  <meta property="og:description" content="Explore the Azza Jewels bangle collection: gold jewellery crafted with care in Oman. Contact our team for product and manufacturing enquiries." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://azzajewels.com/collections/bracelets.html" />
   <meta property="og:image" content="https://azzajewels.com/images/logo.png" />
+  <link rel="stylesheet" href="../styles/collections.css?v=2" />
 </head>
 <body class="category-page">
   <!-- Navigation -->
@@ -165,7 +21,7 @@
     <div class="container">
       <a href="../index.html" class="logo"><img src="../images/logo.png" alt="Azza Jewels Logo" width="381" height="387" /></a>
       <a href="../index.html" class="branding">
-        <h1 class="site-title">Azza Jewels</h1>
+        <h1 class="site-title">AZZA JEWELS</h1>
         <p class="site-tagline">The Sparkle of Oman</p>
       </a>
       <ul class="nav-menu">
@@ -181,140 +37,134 @@
     </div>
   </nav>
 
-  <!-- Hero -->
-  <header class="section">
-    <div class="container text-center">
-      <h1>Bracelets Collection</h1>
-      <p>
-        Embrace the poetry of form in our Bracelets Collection—where strength and
-        delicacy coexist in perfect balance. Whether a minimal 18K gold bangle or an
-        opulent 22K cuff inscribed with traditional Omani motifs, each bracelet is
-        hand-forged, engraved and polished by seasoned artisans. Let these wearable
-        masterpieces accentuate your wrist with the subtle confidence of true luxury.
-      </p>
-      <div class="back-button">
-        <a href="../collections.html" class="btn">&larr; Back to Collections</a>
-      </div>
-    </div>
-  </header>
-
-<!-- Gallery -->
-  <section class="section gallery">
-    <div class="container grid">
-      <div class="gallery-item" onclick="openModal(0)"><img src="../images/bracelets1.jpg" alt="Bracelet 1" loading="lazy" decoding="async" width="800" height="800" /></div>
-      <div class="gallery-item" onclick="openModal(1)"><img src="../images/bracelets2.jpg" alt="Bracelet 2" loading="lazy" decoding="async" width="800" height="800" /></div>
-      <div class="gallery-item" onclick="openModal(2)"><img src="../images/bracelets3.jpg" alt="Bracelet 3" loading="lazy" decoding="async" width="700" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(3)"><img src="../images/bracelets4-web.webp" alt="Bracelet 4" loading="lazy" decoding="async" width="700" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(4)"><img src="../images/bracelets5-web.webp" alt="Bracelet 5" loading="lazy" decoding="async" width="702" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(5)"><img src="../images/bracelets6-web.webp" alt="Bracelet 6" loading="lazy" decoding="async" width="700" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(6)"><img src="../images/bracelets7-web.webp" alt="Bracelet 7" loading="lazy" decoding="async" width="700" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(7)"><img src="../images/bracelets8-web.webp" alt="Bracelet 8" loading="lazy" decoding="async" width="700" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(8)"><img src="../images/bracelets9.jpg" alt="Bracelet 9" loading="lazy" decoding="async" width="700" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(9)"><img src="../images/bracelets10.jpg" alt="Bracelet 10" loading="lazy" decoding="async" width="700" height="500" /></div>
-      <div class="gallery-item" onclick="openModal(10)"><img src="../images/bracelets11-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1051" height="723" /></div>
-      <div class="gallery-item" onclick="openModal(11)"><img src="../images/bracelets12-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1048" height="719" /></div>
-      <div class="gallery-item" onclick="openModal(12)"><img src="../images/bracelets13-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="903" height="712" /></div>
-      <div class="gallery-item" onclick="openModal(13)"><img src="../images/bracelets14-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1037" height="748" /></div>
-      <div class="gallery-item" onclick="openModal(14)"><img src="../images/bracelets15-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1041" height="740" /></div>
-      <div class="gallery-item" onclick="openModal(15)"><img src="../images/bracelets16-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1041" height="767" /></div>
-      <div class="gallery-item" onclick="openModal(16)"><img src="../images/bracelets17-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="962" height="753" /></div>
-      <div class="gallery-item" onclick="openModal(17)"><img src="../images/bracelets18-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="976" height="735" /></div>
-      <div class="gallery-item" onclick="openModal(18)"><img src="../images/bracelets19-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1113" height="754" /></div>
-      <div class="gallery-item" onclick="openModal(19)"><img src="../images/bracelets20-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1077" height="765" /></div>
-      <div class="gallery-item" onclick="openModal(20)"><img src="../images/bracelets21-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1151" height="716" /></div>
-      <div class="gallery-item" onclick="openModal(21)"><img src="../images/bracelets22-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1163" height="714" /></div>
-      <div class="gallery-item" onclick="openModal(22)"><img src="../images/bracelets23-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1098" height="724" /></div>
-      <div class="gallery-item" onclick="openModal(23)"><img src="../images/bracelets24-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1189" height="640" /></div>
-      <div class="gallery-item" onclick="openModal(24)"><img src="../images/bracelets25-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1186" height="755" /></div>
-      <div class="gallery-item" onclick="openModal(25)"><img src="../images/bracelets26-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1113" height="732" /></div>
-      <div class="gallery-item" onclick="openModal(26)"><img src="../images/bracelets27-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1057" height="771" /></div>
-      <div class="gallery-item" onclick="openModal(27)"><img src="../images/bracelets28-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1031" height="559" /></div>
-      <div class="gallery-item" onclick="openModal(28)"><img src="../images/bracelets29-web.webp" alt="Bracelet 10" loading="lazy" decoding="async" width="1164" height="751" /></div>
-
-      <div class="gallery-item" onclick="openModal(29)"><img src="../images/cnc-new-01.webp" alt="Two-tone textured gold bangle set" loading="lazy" decoding="async" width="1444" height="1089" /></div>
-      <div class="gallery-item" onclick="openModal(30)"><img src="../images/azza-bangles-001.webp" alt="Gold bangle set 1" loading="lazy" decoding="async" width="1220" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(31)"><img src="../images/azza-bangles-002.webp" alt="Gold bangle set 2" loading="lazy" decoding="async" width="1282" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(32)"><img src="../images/azza-bangles-003.webp" alt="Gold bangle set 3" loading="lazy" decoding="async" width="1258" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(33)"><img src="../images/azza-bangles-004.webp" alt="Gold bangle set 4" loading="lazy" decoding="async" width="1574" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(34)"><img src="../images/azza-bangles-005.webp" alt="Gold bangle set 5" loading="lazy" decoding="async" width="1394" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(35)"><img src="../images/azza-bangles-006.webp" alt="Gold bangle set 6" loading="lazy" decoding="async" width="1270" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(36)"><img src="../images/azza-bangles-007.webp" alt="Gold bangle set 7" loading="lazy" decoding="async" width="1502" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(37)"><img src="../images/azza-bangles-008.webp" alt="Gold bangle set 8" loading="lazy" decoding="async" width="1504" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(38)"><img src="../images/azza-bangles-009.webp" alt="Gold bangle set 9" loading="lazy" decoding="async" width="1588" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(39)"><img src="../images/azza-bangles-010.webp" alt="Gold bangle set 10" loading="lazy" decoding="async" width="1336" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(40)"><img src="../images/azza-bangles-011.webp" alt="Gold bangle set 11" loading="lazy" decoding="async" width="1264" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(41)"><img src="../images/azza-bangles-012.webp" alt="Gold bangle set 12" loading="lazy" decoding="async" width="1456" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(42)"><img src="../images/azza-bangles-013.webp" alt="Gold bangle set 13" loading="lazy" decoding="async" width="1432" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(43)"><img src="../images/azza-bangles-014.webp" alt="Gold bangle set 14" loading="lazy" decoding="async" width="1500" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(44)"><img src="../images/azza-bangles-015.webp" alt="Gold bangle set 15" loading="lazy" decoding="async" width="1600" height="1462" /></div>
-      <div class="gallery-item" onclick="openModal(45)"><img src="../images/azza-bangles-016.webp" alt="Gold bangle set 16" loading="lazy" decoding="async" width="1538" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(46)"><img src="../images/azza-bangles-017.webp" alt="Gold bangle set 17" loading="lazy" decoding="async" width="1442" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(47)"><img src="../images/azza-bangles-018.webp" alt="Gold bangle set 18" loading="lazy" decoding="async" width="1488" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(48)"><img src="../images/azza-bangles-019.webp" alt="Gold bangle set 19" loading="lazy" decoding="async" width="1344" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(49)"><img src="../images/azza-bangles-020.webp" alt="Gold bangle set 20" loading="lazy" decoding="async" width="1580" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(50)"><img src="../images/azza-bangles-021.webp" alt="Gold bangle set 21" loading="lazy" decoding="async" width="1384" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(51)"><img src="../images/azza-bangles-022.webp" alt="Gold bangle set 22" loading="lazy" decoding="async" width="1346" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(52)"><img src="../images/azza-bangles-023.webp" alt="Gold bangle set 23" loading="lazy" decoding="async" width="1490" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(53)"><img src="../images/azza-bangles-024.webp" alt="Gold bangle set 24" loading="lazy" decoding="async" width="1460" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(54)"><img src="../images/azza-bangles-025.webp" alt="Gold bangle set 25" loading="lazy" decoding="async" width="1504" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(55)"><img src="../images/azza-bangles-026.webp" alt="Gold bangle set 26" loading="lazy" decoding="async" width="1316" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(56)"><img src="../images/azza-bangles-027.webp" alt="Gold bangle set 27" loading="lazy" decoding="async" width="1600" height="1566" /></div>
-      <div class="gallery-item" onclick="openModal(57)"><img src="../images/azza-bangles-028.webp" alt="Gold bangle set 28" loading="lazy" decoding="async" width="1587" height="1597" /></div>
-      <div class="gallery-item" onclick="openModal(58)"><img src="../images/azza-bangles-029.webp" alt="Gold bangle set 29" loading="lazy" decoding="async" width="1600" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(59)"><img src="../images/azza-bangles-030.webp" alt="Gold bangle set 30" loading="lazy" decoding="async" width="1600" height="1346" /></div>
-      <div class="gallery-item" onclick="openModal(60)"><img src="../images/azza-bangles-031.webp" alt="Gold bangle set 31" loading="lazy" decoding="async" width="1152" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(61)"><img src="../images/azza-bangles-032.webp" alt="Gold bangle set 32" loading="lazy" decoding="async" width="1600" height="1574" /></div>
-      <div class="gallery-item" onclick="openModal(62)"><img src="../images/azza-bangles-033.webp" alt="Gold bangle set 33" loading="lazy" decoding="async" width="1600" height="1530" /></div>
-      <div class="gallery-item" onclick="openModal(63)"><img src="../images/azza-bangles-041.webp" alt="Gold bangle set 34" loading="lazy" decoding="async" width="1340" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(64)"><img src="../images/azza-bangles-042.webp" alt="Gold bangle set 35" loading="lazy" decoding="async" width="1332" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(65)"><img src="../images/azza-bangles-043.webp" alt="Gold bangle set 36" loading="lazy" decoding="async" width="1324" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(66)"><img src="../images/azza-bangles-044.webp" alt="Gold bangle set 37" loading="lazy" decoding="async" width="1376" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(67)"><img src="../images/azza-bangles-045.webp" alt="Gold bangle set 38" loading="lazy" decoding="async" width="1596" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(68)"><img src="../images/azza-bangles-046.webp" alt="Gold bangle set 39" loading="lazy" decoding="async" width="1410" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(69)"><img src="../images/azza-bangles-047.webp" alt="Gold bangle set 40" loading="lazy" decoding="async" width="1282" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(70)"><img src="../images/azza-bangles-048.webp" alt="Gold bangle set 41" loading="lazy" decoding="async" width="1422" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(71)"><img src="../images/azza-bangles-049.webp" alt="Gold bangle set 42" loading="lazy" decoding="async" width="1450" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(72)"><img src="../images/azza-bangles-050.webp" alt="Gold bangle set 43" loading="lazy" decoding="async" width="1418" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(73)"><img src="../images/azza-bangles-051.webp" alt="Gold bangle set 44" loading="lazy" decoding="async" width="1380" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(74)"><img src="../images/azza-bangles-052.webp" alt="Gold bangle set 45" loading="lazy" decoding="async" width="1376" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(75)"><img src="../images/azza-bangles-053.webp" alt="Gold bangle set 46" loading="lazy" decoding="async" width="1332" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(76)"><img src="../images/azza-bangles-054.webp" alt="Gold bangle set 47" loading="lazy" decoding="async" width="1288" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(77)"><img src="../images/azza-bangles-055.webp" alt="Gold bangle set 48" loading="lazy" decoding="async" width="1132" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(78)"><img src="../images/azza-bangles-056.webp" alt="Gold bangle set 49" loading="lazy" decoding="async" width="1438" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(79)"><img src="../images/azza-bangles-057.webp" alt="Gold bangle set 50" loading="lazy" decoding="async" width="1252" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(80)"><img src="../images/azza-bangles-058.webp" alt="Gold bangle set 51" loading="lazy" decoding="async" width="1268" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(81)"><img src="../images/azza-bangles-059.webp" alt="Gold bangle set 52" loading="lazy" decoding="async" width="1352" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(82)"><img src="../images/azza-bangles-060.webp" alt="Gold bangle set 53" loading="lazy" decoding="async" width="1184" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(83)"><img src="../images/azza-bangles-061.webp" alt="Gold bangle set 54" loading="lazy" decoding="async" width="1368" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(84)"><img src="../images/azza-bangles-062.webp" alt="Gold bangle set 55" loading="lazy" decoding="async" width="1514" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(85)"><img src="../images/azza-bangles-063.webp" alt="Gold bangle set 56" loading="lazy" decoding="async" width="1322" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(86)"><img src="../images/azza-bangles-064.webp" alt="Gold bangle set 57" loading="lazy" decoding="async" width="1274" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(87)"><img src="../images/azza-bangles-065.webp" alt="Gold bangle set 58" loading="lazy" decoding="async" width="1452" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(88)"><img src="../images/azza-bangles-066.webp" alt="Gold bangle set 59" loading="lazy" decoding="async" width="1294" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(89)"><img src="../images/azza-bangles-067.webp" alt="Gold bangle set 60" loading="lazy" decoding="async" width="1362" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(90)"><img src="../images/azza-bangles-068.webp" alt="Gold bangle set 61" loading="lazy" decoding="async" width="1394" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(91)"><img src="../images/azza-bangles-069.webp" alt="Gold bangle set 62" loading="lazy" decoding="async" width="1468" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(92)"><img src="../images/azza-bangles-070.webp" alt="Gold bangle set 63" loading="lazy" decoding="async" width="1472" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(93)"><img src="../images/azza-bangles-071.webp" alt="Gold bangle set 64" loading="lazy" decoding="async" width="1256" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(94)"><img src="../images/azza-bangles-072.webp" alt="Gold bangle set 65" loading="lazy" decoding="async" width="1540" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(95)"><img src="../images/azza-bangles-073.webp" alt="Gold bangle set 66" loading="lazy" decoding="async" width="1500" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(96)"><img src="../images/azza-bangles-074.webp" alt="Gold bangle set 67" loading="lazy" decoding="async" width="1536" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(97)"><img src="../images/azza-bangles-075.webp" alt="Gold bangle set 68" loading="lazy" decoding="async" width="1376" height="1600" /></div>
-    </div>
-  </section>
-
-  <!-- Modal -->
-  <div id="imageModal" class="modal">
-    <span class="close" onclick="closeModal()">&times;</span>
-    <div class="nav-arrow prev" onclick="changeImage(-1)">&#10094;</div>
-    <div class="nav-arrow next" onclick="changeImage(1)">&#10095;</div>
-    <img class="modal-content" id="modalImage" alt="" loading="lazy" decoding="async" />
-    <div class="image-counter">
-      <span id="currentImageNumber">1</span> / <span id="totalImages">98</span>
-    </div>
-  </div>
-
-  <!-- Footer -->
+  <main data-gallery="bangles" class="catalog">
+    <header class="catalog-heading container">
+      <a class="catalog-back" href="../collections.html">← Collections</a>
+      <h1>Bangle Collection</h1>
+    </header>
+    <section class="container" data-gallery-results aria-label="Bangle Collection">
+<div class="catalog-block"><div class="catalog-grid">
+<a class="catalog-tile" href="../images/collections/gold-026.webp"><img src="../images/collections/gold-026.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-027.webp"><img src="../images/collections/gold-027.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-038.webp"><img src="../images/collections/gold-038.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-039.webp"><img src="../images/collections/gold-039.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-040.webp"><img src="../images/collections/gold-040.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-041.webp"><img src="../images/collections/gold-041.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-042.webp"><img src="../images/collections/gold-042.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-043.webp"><img src="../images/collections/gold-043.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-044.webp"><img src="../images/collections/gold-044.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-045.webp"><img src="../images/collections/gold-045.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-046.webp"><img src="../images/collections/gold-046.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-047.webp"><img src="../images/collections/gold-047.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-048.webp"><img src="../images/collections/gold-048.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-049.webp"><img src="../images/collections/gold-049.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-050.webp"><img src="../images/collections/gold-050.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-051.webp"><img src="../images/collections/gold-051.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-052.webp"><img src="../images/collections/gold-052.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-053.webp"><img src="../images/collections/gold-053.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-054.webp"><img src="../images/collections/gold-054.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-055.webp"><img src="../images/collections/gold-055.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-056.webp"><img src="../images/collections/gold-056.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-057.webp"><img src="../images/collections/gold-057.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-058.webp"><img src="../images/collections/gold-058.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-059.webp"><img src="../images/collections/gold-059.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-060.webp"><img src="../images/collections/gold-060.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-061.webp"><img src="../images/collections/gold-061.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-062.webp"><img src="../images/collections/gold-062.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-063.webp"><img src="../images/collections/gold-063.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-064.webp"><img src="../images/collections/gold-064.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-065.webp"><img src="../images/collections/gold-065.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-066.webp"><img src="../images/collections/gold-066.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-067.webp"><img src="../images/collections/gold-067.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-068.webp"><img src="../images/collections/gold-068.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-069.webp"><img src="../images/collections/gold-069.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-070.webp"><img src="../images/collections/gold-070.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-078.webp"><img src="../images/collections/gold-078.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-079.webp"><img src="../images/collections/gold-079.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-080.webp"><img src="../images/collections/gold-080.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-081.webp"><img src="../images/collections/gold-081.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-082.webp"><img src="../images/collections/gold-082.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-083.webp"><img src="../images/collections/gold-083.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-084.webp"><img src="../images/collections/gold-084.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-085.webp"><img src="../images/collections/gold-085.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-086.webp"><img src="../images/collections/gold-086.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-087.webp"><img src="../images/collections/gold-087.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-088.webp"><img src="../images/collections/gold-088.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-089.webp"><img src="../images/collections/gold-089.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-090.webp"><img src="../images/collections/gold-090.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-091.webp"><img src="../images/collections/gold-091.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-092.webp"><img src="../images/collections/gold-092.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-093.webp"><img src="../images/collections/gold-093.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-094.webp"><img src="../images/collections/gold-094.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-095.webp"><img src="../images/collections/gold-095.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-096.webp"><img src="../images/collections/gold-096.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-097.webp"><img src="../images/collections/gold-097.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-098.webp"><img src="../images/collections/gold-098.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-099.webp"><img src="../images/collections/gold-099.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-100.webp"><img src="../images/collections/gold-100.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-101.webp"><img src="../images/collections/gold-101.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-102.webp"><img src="../images/collections/gold-102.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-103.webp"><img src="../images/collections/gold-103.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-104.webp"><img src="../images/collections/gold-104.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-105.webp"><img src="../images/collections/gold-105.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-106.webp"><img src="../images/collections/gold-106.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-107.webp"><img src="../images/collections/gold-107.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-108.webp"><img src="../images/collections/gold-108.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-109.webp"><img src="../images/collections/gold-109.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-110.webp"><img src="../images/collections/gold-110.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-111.webp"><img src="../images/collections/gold-111.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-112.webp"><img src="../images/collections/gold-112.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets1.webp"><img src="../images/collections/studio-bracelets1.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets2.webp"><img src="../images/collections/studio-bracelets2.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets3.webp"><img src="../images/collections/studio-bracelets3.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets4-web.webp"><img src="../images/collections/studio-bracelets4-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets5-web.webp"><img src="../images/collections/studio-bracelets5-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets6-web.webp"><img src="../images/collections/studio-bracelets6-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets7-web.webp"><img src="../images/collections/studio-bracelets7-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets8-web.webp"><img src="../images/collections/studio-bracelets8-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets11-web.webp"><img src="../images/collections/studio-bracelets11-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets12-web.webp"><img src="../images/collections/studio-bracelets12-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets13-web.webp"><img src="../images/collections/studio-bracelets13-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets14-web.webp"><img src="../images/collections/studio-bracelets14-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets15-web.webp"><img src="../images/collections/studio-bracelets15-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets16-web.webp"><img src="../images/collections/studio-bracelets16-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets17-web.webp"><img src="../images/collections/studio-bracelets17-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets18-web.webp"><img src="../images/collections/studio-bracelets18-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets19-web.webp"><img src="../images/collections/studio-bracelets19-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets20-web.webp"><img src="../images/collections/studio-bracelets20-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets21-web.webp"><img src="../images/collections/studio-bracelets21-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets22-web.webp"><img src="../images/collections/studio-bracelets22-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets23-web.webp"><img src="../images/collections/studio-bracelets23-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets24-web.webp"><img src="../images/collections/studio-bracelets24-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets25-web.webp"><img src="../images/collections/studio-bracelets25-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets26-web.webp"><img src="../images/collections/studio-bracelets26-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets27-web.webp"><img src="../images/collections/studio-bracelets27-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets28-web.webp"><img src="../images/collections/studio-bracelets28-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-bracelets29-web.webp"><img src="../images/collections/studio-bracelets29-web.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-01-web.webp"><img src="../images/collections/studio-cnc-gallery-01-web.webp" alt="CNC-crafted gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-02-web.webp"><img src="../images/collections/studio-cnc-gallery-02-web.webp" alt="CNC-crafted gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-06-web.webp"><img src="../images/collections/studio-cnc-gallery-06-web.webp" alt="CNC-crafted gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-07-web.webp"><img src="../images/collections/studio-cnc-gallery-07-web.webp" alt="CNC-crafted gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-08-web.webp"><img src="../images/collections/studio-cnc-gallery-08-web.webp" alt="CNC-crafted gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-bangles-01-web.webp"><img src="../images/collections/studio-cnc-bangles-01-web.webp" alt="CNC-crafted gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-bangles-02-web.webp"><img src="../images/collections/studio-cnc-bangles-02-web.webp" alt="CNC-crafted gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-01.webp"><img src="../images/collections/studio-cnc-new-01.webp" alt="Two-tone textured gold bangle set" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-018.webp"><img src="../images/collections/gold-018.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-019.webp"><img src="../images/collections/gold-019.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-020.webp"><img src="../images/collections/gold-020.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-021.webp"><img src="../images/collections/gold-021.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-024.webp"><img src="../images/collections/gold-024.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-025.webp"><img src="../images/collections/gold-025.webp" alt="Gold bangles" loading="lazy" decoding="async" /></a>
+</div></div>
+    </section>
+    <dialog class="catalog-dialog" aria-label="Jewellery photo">
+      <button type="button" data-close aria-label="Close">×</button>
+      <button type="button" data-prev aria-label="Previous image">‹</button>
+      <img alt="" />
+      <button type="button" data-next aria-label="Next image">›</button>
+      <p aria-live="polite"></p>
+    </dialog>
+  </main>
   <footer class="footer">
     <div class="footer-inner">
       <ul class="social-icons">
@@ -325,160 +175,6 @@
       <p class="footer-note">© 2025 Azza Jewels. All rights reserved.</p>
     </div>
   </footer>
-
-  <script>
-    document.querySelector('.nav-toggle').addEventListener('click', () => {
-      document.querySelector('.nav-menu').classList.toggle('nav-menu_visible');
-    });
-
-    const images = [
-      { src: '../images/bracelets1.jpg', alt: 'Bracelet 1' },
-      { src: '../images/bracelets2.jpg', alt: 'Bracelet 2' },
-      { src: '../images/bracelets3.jpg', alt: 'Bracelet 3' },
-      { src: '../images/bracelets4-web.webp', alt: 'Bracelet 4' },
-      { src: '../images/bracelets5-web.webp', alt: 'Bracelet 5' },
-      { src: '../images/bracelets6-web.webp', alt: 'Bracelet 6' },
-      { src: '../images/bracelets7-web.webp', alt: 'Bracelet 7' },
-      { src: '../images/bracelets8-web.webp', alt: 'Bracelet 8' },
-      { src: '../images/bracelets9.jpg', alt: 'Bracelet 9' },
-      { src: '../images/bracelets10.jpg', alt: 'Bracelet 10' },
-      { src: '../images/bracelets11-web.webp', alt: 'Bracelet 11' },
-      { src: '../images/bracelets12-web.webp', alt: 'Bracelet 12' },
-      { src: '../images/bracelets13-web.webp', alt: 'Bracelet 13' },
-      { src: '../images/bracelets14-web.webp', alt: 'Bracelet 14' },
-      { src: '../images/bracelets15-web.webp', alt: 'Bracelet 15' },
-      { src: '../images/bracelets16-web.webp', alt: 'Bracelet 16' },
-      { src: '../images/bracelets17-web.webp', alt: 'Bracelet 17' },
-      { src: '../images/bracelets18-web.webp', alt: 'Bracelet 18' },
-      { src: '../images/bracelets19-web.webp', alt: 'Bracelet 19' },
-      { src: '../images/bracelets20-web.webp', alt: 'Bracelet 20' },
-      { src: '../images/bracelets21-web.webp', alt: 'Bracelet 21' },
-      { src: '../images/bracelets22-web.webp', alt: 'Bracelet 22' },
-      { src: '../images/bracelets23-web.webp', alt: 'Bracelet 23' },
-      { src: '../images/bracelets24-web.webp', alt: 'Bracelet 24' },
-      { src: '../images/bracelets25-web.webp', alt: 'Bracelet 25' },
-      { src: '../images/bracelets26-web.webp', alt: 'Bracelet 26' },
-      { src: '../images/bracelets27-web.webp', alt: 'Bracelet 27' },
-      { src: '../images/bracelets28-web.webp', alt: 'Bracelet 28' },
-      { src: '../images/bracelets29-web.webp', alt: 'Bracelet 29' },
-      { src: '../images/cnc-new-01.webp', alt: 'Two-tone textured gold bangle set' },
-      { src: '../images/azza-bangles-001.webp', alt: 'Gold bangle set 1' },
-      { src: '../images/azza-bangles-002.webp', alt: 'Gold bangle set 2' },
-      { src: '../images/azza-bangles-003.webp', alt: 'Gold bangle set 3' },
-      { src: '../images/azza-bangles-004.webp', alt: 'Gold bangle set 4' },
-      { src: '../images/azza-bangles-005.webp', alt: 'Gold bangle set 5' },
-      { src: '../images/azza-bangles-006.webp', alt: 'Gold bangle set 6' },
-      { src: '../images/azza-bangles-007.webp', alt: 'Gold bangle set 7' },
-      { src: '../images/azza-bangles-008.webp', alt: 'Gold bangle set 8' },
-      { src: '../images/azza-bangles-009.webp', alt: 'Gold bangle set 9' },
-      { src: '../images/azza-bangles-010.webp', alt: 'Gold bangle set 10' },
-      { src: '../images/azza-bangles-011.webp', alt: 'Gold bangle set 11' },
-      { src: '../images/azza-bangles-012.webp', alt: 'Gold bangle set 12' },
-      { src: '../images/azza-bangles-013.webp', alt: 'Gold bangle set 13' },
-      { src: '../images/azza-bangles-014.webp', alt: 'Gold bangle set 14' },
-      { src: '../images/azza-bangles-015.webp', alt: 'Gold bangle set 15' },
-      { src: '../images/azza-bangles-016.webp', alt: 'Gold bangle set 16' },
-      { src: '../images/azza-bangles-017.webp', alt: 'Gold bangle set 17' },
-      { src: '../images/azza-bangles-018.webp', alt: 'Gold bangle set 18' },
-      { src: '../images/azza-bangles-019.webp', alt: 'Gold bangle set 19' },
-      { src: '../images/azza-bangles-020.webp', alt: 'Gold bangle set 20' },
-      { src: '../images/azza-bangles-021.webp', alt: 'Gold bangle set 21' },
-      { src: '../images/azza-bangles-022.webp', alt: 'Gold bangle set 22' },
-      { src: '../images/azza-bangles-023.webp', alt: 'Gold bangle set 23' },
-      { src: '../images/azza-bangles-024.webp', alt: 'Gold bangle set 24' },
-      { src: '../images/azza-bangles-025.webp', alt: 'Gold bangle set 25' },
-      { src: '../images/azza-bangles-026.webp', alt: 'Gold bangle set 26' },
-      { src: '../images/azza-bangles-027.webp', alt: 'Gold bangle set 27' },
-      { src: '../images/azza-bangles-028.webp', alt: 'Gold bangle set 28' },
-      { src: '../images/azza-bangles-029.webp', alt: 'Gold bangle set 29' },
-      { src: '../images/azza-bangles-030.webp', alt: 'Gold bangle set 30' },
-      { src: '../images/azza-bangles-031.webp', alt: 'Gold bangle set 31' },
-      { src: '../images/azza-bangles-032.webp', alt: 'Gold bangle set 32' },
-      { src: '../images/azza-bangles-033.webp', alt: 'Gold bangle set 33' },
-      { src: '../images/azza-bangles-041.webp', alt: 'Gold bangle set 34' },
-      { src: '../images/azza-bangles-042.webp', alt: 'Gold bangle set 35' },
-      { src: '../images/azza-bangles-043.webp', alt: 'Gold bangle set 36' },
-      { src: '../images/azza-bangles-044.webp', alt: 'Gold bangle set 37' },
-      { src: '../images/azza-bangles-045.webp', alt: 'Gold bangle set 38' },
-      { src: '../images/azza-bangles-046.webp', alt: 'Gold bangle set 39' },
-      { src: '../images/azza-bangles-047.webp', alt: 'Gold bangle set 40' },
-      { src: '../images/azza-bangles-048.webp', alt: 'Gold bangle set 41' },
-      { src: '../images/azza-bangles-049.webp', alt: 'Gold bangle set 42' },
-      { src: '../images/azza-bangles-050.webp', alt: 'Gold bangle set 43' },
-      { src: '../images/azza-bangles-051.webp', alt: 'Gold bangle set 44' },
-      { src: '../images/azza-bangles-052.webp', alt: 'Gold bangle set 45' },
-      { src: '../images/azza-bangles-053.webp', alt: 'Gold bangle set 46' },
-      { src: '../images/azza-bangles-054.webp', alt: 'Gold bangle set 47' },
-      { src: '../images/azza-bangles-055.webp', alt: 'Gold bangle set 48' },
-      { src: '../images/azza-bangles-056.webp', alt: 'Gold bangle set 49' },
-      { src: '../images/azza-bangles-057.webp', alt: 'Gold bangle set 50' },
-      { src: '../images/azza-bangles-058.webp', alt: 'Gold bangle set 51' },
-      { src: '../images/azza-bangles-059.webp', alt: 'Gold bangle set 52' },
-      { src: '../images/azza-bangles-060.webp', alt: 'Gold bangle set 53' },
-      { src: '../images/azza-bangles-061.webp', alt: 'Gold bangle set 54' },
-      { src: '../images/azza-bangles-062.webp', alt: 'Gold bangle set 55' },
-      { src: '../images/azza-bangles-063.webp', alt: 'Gold bangle set 56' },
-      { src: '../images/azza-bangles-064.webp', alt: 'Gold bangle set 57' },
-      { src: '../images/azza-bangles-065.webp', alt: 'Gold bangle set 58' },
-      { src: '../images/azza-bangles-066.webp', alt: 'Gold bangle set 59' },
-      { src: '../images/azza-bangles-067.webp', alt: 'Gold bangle set 60' },
-      { src: '../images/azza-bangles-068.webp', alt: 'Gold bangle set 61' },
-      { src: '../images/azza-bangles-069.webp', alt: 'Gold bangle set 62' },
-      { src: '../images/azza-bangles-070.webp', alt: 'Gold bangle set 63' },
-      { src: '../images/azza-bangles-071.webp', alt: 'Gold bangle set 64' },
-      { src: '../images/azza-bangles-072.webp', alt: 'Gold bangle set 65' },
-      { src: '../images/azza-bangles-073.webp', alt: 'Gold bangle set 66' },
-      { src: '../images/azza-bangles-074.webp', alt: 'Gold bangle set 67' },
-      { src: '../images/azza-bangles-075.webp', alt: 'Gold bangle set 68' },
-    ];
-
-    let currentImageIndex = 0;
-
-    function openModal(index) {
-      currentImageIndex = index;
-      const modal = document.getElementById('imageModal');
-      const modalImg = document.getElementById('modalImage');
-      const currentNumber = document.getElementById('currentImageNumber');
-      const totalImages = document.getElementById('totalImages');
-
-      modal.classList.add('active');
-      modalImg.src = images[index].src;
-      modalImg.alt = images[index].alt;
-      currentNumber.textContent = index + 1;
-      totalImages.textContent = images.length;
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeModal() {
-      document.getElementById('imageModal').classList.remove('active');
-      document.body.style.overflow = 'auto';
-    }
-
-    function changeImage(direction) {
-      currentImageIndex += direction;
-      if (currentImageIndex >= images.length) currentImageIndex = 0;
-      if (currentImageIndex < 0) currentImageIndex = images.length - 1;
-
-      const modalImg = document.getElementById('modalImage');
-      const currentNumber = document.getElementById('currentImageNumber');
-      modalImg.src = images[currentImageIndex].src;
-      modalImg.alt = images[currentImageIndex].alt;
-      modalImg.alt = images[currentImageIndex].alt;
-      currentNumber.textContent = currentImageIndex + 1;
-    }
-
-    document.getElementById('imageModal').addEventListener('click', function(e) {
-      if (e.target === this) closeModal();
-    });
-
-    document.addEventListener('keydown', function(e) {
-      const modal = document.getElementById('imageModal');
-      if (modal.classList.contains('active')) {
-        if (e.key === 'Escape') closeModal();
-        if (e.key === 'ArrowLeft') changeImage(-1);
-        if (e.key === 'ArrowRight') changeImage(1);
-      }
-    });
-  </script>
+  <script src="../scripts/gallery.js?v=5" defer></script>
 </body>
 </html>

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.github.com; img-src 'self' blob:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; form-action 'none'; base-uri 'none'; object-src 'none'" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Collection Photo Uploader | Azza Jewels</title>
+  <link rel="icon" href="../images/logo.png" />
+  <link rel="stylesheet" href="../style.css?v=10" />
+  <link rel="stylesheet" href="upload.css" />
+</head>
+<body>
+  <header class="upload-header">
+    <a href="../index.html"><img src="../images/logo.png" width="44" height="44" alt="" /> AZZA JEWELS</a>
+    <a href="../collections.html">View collections</a>
+  </header>
+  <main>
+    <h1>Upload collection photos</h1>
+    <p class="upload-intro">Choose a collection, preview your photos and publish them to the website.</p>
+
+    <form id="connection" method="post" class="upload-panel">
+      <h2>Connect to GitHub</h2>
+      <p>Use your own repository access token for the existing website repository.</p>
+      <label for="repo">Website repository</label>
+      <input id="repo" name="repo" required placeholder="owner/repository or GitHub URL" autocomplete="off" />
+      <label for="token">GitHub access token</label>
+      <input id="token" type="password" required autocomplete="off" />
+      <button type="submit">Connect</button>
+      <details>
+        <summary>First-time setup</summary>
+        <ol>
+          <li>Accept your invitation to the existing Azza Jewels GitHub repository.</li>
+          <li><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create a fine-grained token</a> for that repository with <strong>Contents: Read and write</strong>. If your account is an outside or repository collaborator, GitHub requires a <a href="https://github.com/settings/tokens/new" target="_blank" rel="noopener noreferrer">classic token</a> instead. Use <strong>public_repo</strong> for a public repository or <strong>repo</strong> for a private one.</li>
+          <li>Enter the repository and paste the token above. This page keeps your token in memory until you disconnect or close it.</li>
+        </ol>
+        <p>The repository’s default branch must publish the website. If it uses a different publishing branch, enter it below.</p>
+        <label for="branch">Publishing branch (optional)</label>
+        <input id="branch" name="branch" autocomplete="off" placeholder="Default branch" />
+      </details>
+    </form>
+
+    <form id="publisher" class="upload-panel" hidden>
+      <div class="upload-panel-heading">
+        <h2>Add photos</h2>
+        <button type="button" id="disconnect" class="secondary">Disconnect</button>
+      </div>
+      <label for="collection">Collection</label>
+      <select id="collection" name="collection" required>
+        <option value="">Choose a collection</option>
+        <option value="handmade:necklaces">Handmade necklaces</option>
+        <option value="handmade:bangles">Handmade bangles</option>
+        <option value="handmade:pendants">Handmade pendants</option>
+        <option value="cnc:necklaces">CNC necklaces</option>
+        <option value="cnc:bangles">CNC bangles</option>
+        <option value="cnc:anklets">CNC anklets</option>
+      </select>
+      <div id="necklace-style" hidden>
+        <label for="group">Necklace style (optional)</label>
+        <select id="group" name="group">
+          <option value="">General necklaces</option>
+          <option>Long necklaces</option><option>Short necklaces</option><option>Chokers</option><option>Necklace sets</option>
+        </select>
+      </div>
+      <div id="cnc-replacement" hidden>
+        <label for="replace-photo">Replace a CNC photo (optional)</label>
+        <select id="replace-photo" name="replace-photo"><option value="">Add new photos</option></select>
+        <div id="replace-preview" class="upload-preview"></div>
+      </div>
+      <label for="files">Product photos</label>
+      <p>Choose finished JPEG, PNG or WebP photos. You can upload up to 15 at a time.</p>
+      <input id="files" name="files" type="file" accept="image/jpeg,image/png,image/webp" required multiple />
+      <div id="preview" class="upload-preview" aria-label="Photo previews"></div>
+      <button id="publish" type="submit">Publish photos</button>
+    </form>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+  <script type="module" src="upload.js"></script>
+</body>
+</html>

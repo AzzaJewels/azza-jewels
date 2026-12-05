@@ -3,182 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Azza Jewels | Necklaces</title>
+  <title>Azza Jewels | Necklace Collection</title>
   <link rel="icon" href="../images/logo.png" type="image/png"/>
-  <link rel="stylesheet" href="../style.css?v=7"/>
-  <style>
-    /* Enhanced gallery styles */
-    .gallery-item {
-      position: relative;
-      cursor: pointer;
-      overflow: hidden;
-      border-radius: 8px;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-      background: #f8f8f8;
-    }
-    
-    .gallery-item:hover {
-      transform: scale(1.05);
-      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-    }
-    
-    .gallery-item img {
-      width: 100%;
-      height: 300px;
-      object-fit: contain; /* Changed from cover to contain to prevent cropping */
-      object-position: center;
-      transition: transform 0.3s ease;
-      background: white;
-    }
-    
-    .gallery-item:hover img {
-      transform: scale(1.1);
-    }
-    
-    /* Overlay icon */
-    .gallery-item::after {
-      content: '🔍';
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      font-size: 2rem;
-      color: white;
-      background: rgba(0,0,0,0.6);
-      width: 60px;
-      height: 60px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-    
-    .gallery-item:hover::after {
-      opacity: 1;
-    }
-    
-    /* Modal styles */
-    .modal {
-      display: none;
-      position: fixed;
-      z-index: 1000;
-      left: 0;
-      top: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0,0,0,0.9);
-      animation: fadeIn 0.3s ease;
-    }
-    
-    .modal.active {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-    
-    .modal-content {
-      max-width: 90%;
-      max-height: 90%;
-      object-fit: contain;
-      border-radius: 8px;
-      animation: zoomIn 0.3s ease;
-    }
-    
-    @keyframes zoomIn {
-      from { transform: scale(0.3); }
-      to { transform: scale(1); }
-    }
-    
-    .close {
-      position: absolute;
-      top: 20px;
-      right: 35px;
-      color: white;
-      font-size: 40px;
-      font-weight: bold;
-      cursor: pointer;
-      z-index: 1001;
-      transition: color 0.3s ease;
-    }
-    
-    .close:hover {
-      color: #ccc;
-    }
-    
-    /* Navigation arrows */
-    .nav-arrow {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      color: white;
-      font-size: 30px;
-      font-weight: bold;
-      cursor: pointer;
-      background: rgba(0,0,0,0.5);
-      padding: 10px 15px;
-      border-radius: 50%;
-      transition: background 0.3s ease;
-      user-select: none;
-    }
-    
-    .nav-arrow:hover {
-      background: rgba(0,0,0,0.8);
-    }
-    
-    .prev {
-      left: 20px;
-    }
-    
-    .next {
-      right: 20px;
-    }
-    
-    /* Image counter */
-    .image-counter {
-      position: absolute;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%);
-      color: white;
-      background: rgba(0,0,0,0.6);
-      padding: 8px 16px;
-      border-radius: 20px;
-      font-size: 14px;
-    }
-    
-    /* Responsive adjustments */
-    @media (max-width: 768px) {
-      .gallery-item img {
-        height: 250px;
-      }
-      
-      .close {
-        top: 10px;
-        right: 20px;
-        font-size: 30px;
-      }
-      
-      .nav-arrow {
-        font-size: 24px;
-        padding: 8px 12px;
-      }
-      
-      .prev {
-        left: 10px;
-      }
-      
-      .next {
-        right: 10px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="../style.css?v=10"/>
   <meta name="description" content="Explore the Azza Jewels necklaces collection: gold jewellery crafted with care in Oman. Contact our team for product and manufacturing enquiries." />
   <link rel="canonical" href="https://azzajewels.com/collections/necklaces.html" />
   <meta property="og:title" content="Azza Jewels | Necklaces" />
@@ -186,6 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://azzajewels.com/collections/necklaces.html" />
   <meta property="og:image" content="https://azzajewels.com/images/logo.png" />
+  <link rel="stylesheet" href="../styles/collections.css?v=2" />
 </head>
 <body class="category-page">
   <!-- Navigation -->
@@ -194,7 +22,7 @@
       <a href="../index.html" class="logo"><img src="../images/logo.png" alt="Azza Jewels Logo" width="381" height="387" /></a>
       <!--  Make the branding clickable --> 
       <a href="../index.html" class="branding">
-        <h1 class="site-title">Azza Jewels</h1>
+        <h1 class="site-title">AZZA JEWELS</h1>
         <p class="site-tagline">The Sparkle of Oman</p>
       </a>
       <ul class="nav-menu">
@@ -210,149 +38,99 @@
     </div>
   </nav>
 
-  <!-- Hero -->
-  <header class="section">
-    <div class="container text-center">
-      <h1>Necklaces Collection</h1>
-      <p>
-        Adorn your décolletage with our Necklaces Collection, a narrative spun from
-        threads of heritage and innovation. Crafted in 21K gold and platinum, each
-        necklace is born from delicate hand-engraving and precision stone-setting—
-        pearls, rubies and diamonds aligned to catch the light in exquisite harmony.
-        These pieces transcend accessory to become heirlooms, bearing stories of
-        craftsmanship and culture.
-      </p>      
-      <!-- Back Button -->
-      <div class="back-button">
-        <a href="../collections.html" class="btn">&larr; Back to Collections</a>
-      </div>
-    </div>
-  </header>
-
-<!-- Gallery -->
-  <section class="section gallery">
-    <div class="container grid">
-      <div class="gallery-item" onclick="openModal(0)">
-        <img src="../images/necklace1-web.webp" alt="Elegant Filigree Chain Necklace" loading="lazy" decoding="async" width="615" height="583" />
-      </div>
-      <div class="gallery-item" onclick="openModal(1)">
-        <img src="../images/necklace2-web.webp" alt="Diamond and Pearl Statement Necklace" loading="lazy" decoding="async" width="661" height="743" />
-      </div>
-      <div class="gallery-item" onclick="openModal(2)">
-        <img src="../images/necklace3-web.webp" alt="Traditional Omani Gold Choker" loading="lazy" decoding="async" width="608" height="614" />
-      </div>
-      <div class="gallery-item" onclick="openModal(3)">
-        <img src="../images/necklace4-web.webp" alt="Ruby and Gold Layered Necklace" loading="lazy" decoding="async" width="794" height="601" />
-      </div>
-      <div class="gallery-item" onclick="openModal(4)">
-        <img src="../images/necklace5-web.webp" alt="Emerald Pendant Statement Piece" loading="lazy" decoding="async" width="625" height="573" />
-      </div>
-      <div class="gallery-item" onclick="openModal(5)">
-        <img src="../images/necklace6-web.webp" alt="Intricate Gold Chain with Gemstones" loading="lazy" decoding="async" width="556" height="606" />
-      </div>
-      <div class="gallery-item" onclick="openModal(6)">
-        <img src="../images/necklace7.png" alt="Multi-Strand Pearl and Gold Necklace" loading="lazy" decoding="async" width="355" height="483" />
-      </div>
-      <div class="gallery-item" onclick="openModal(7)">
-        <img src="../images/necklace8-web.webp" alt="Vintage-Inspired Diamond Collar" loading="lazy" decoding="async" width="718" height="507" />
-      </div>
-      <div class="gallery-item" onclick="openModal(8)">
-        <img src="../images/necklace9-web.webp" alt="Sapphire and Gold Pendant Necklace" loading="lazy" decoding="async" width="594" height="500" />
-      </div>
-      <div class="gallery-item" onclick="openModal(9)">
-        <img src="../images/necklace10-web.webp" alt="Delicate Gold Chain with Geometric Pendant" loading="lazy" decoding="async" width="621" height="519" />
-      </div>
-      <div class="gallery-item" onclick="openModal(10)">
-        <img src="../images/necklace11-web.webp" alt="Bold Statement Collar Necklace" loading="lazy" decoding="async" width="649" height="485" />
-      </div>
-      <div class="gallery-item" onclick="openModal(11)">
-        <img src="../images/necklace12.png" alt="Contemporary Mixed-Metal Design" loading="lazy" decoding="async" width="284" height="584" />
-      </div>
-      <div class="gallery-item" onclick="openModal(12)">
-        <img src="../images/necklace13-web.webp" alt="Elegant Minimalist Chain" loading="lazy" decoding="async" width="1016" height="1280" />
-      </div>
-      <div class="gallery-item" onclick="openModal(13)">
-        <img src="../images/necklace14.png" alt="Ornate Traditional Design" loading="lazy" decoding="async" width="356" height="479" />
-      </div>
-      <div class="gallery-item" onclick="openModal(14)">
-        <img src="../images/necklace15-web.webp" alt="Platinum and Diamond Tennis Necklace" loading="lazy" decoding="async" width="503" height="518" />
-      </div>
-      <div class="gallery-item" onclick="openModal(15)">
-        <img src="../images/necklace16.png" alt="Baroque Pearl and Gold Statement" loading="lazy" decoding="async" width="312" height="510" />
-      </div>
-      <div class="gallery-item" onclick="openModal(16)">
-        <img src="../images/necklace17.png" alt="Cascading Diamond Waterfall Necklace" loading="lazy" decoding="async" width="363" height="461" />
-      </div>
-      <div class="gallery-item" onclick="openModal(17)">
-        <img src="../images/necklace18.png" alt="Antique-Style Filigree Choker" loading="lazy" decoding="async" width="283" height="486" />
-      </div>
-      <div class="gallery-item" onclick="openModal(18)">
-        <img src="../images/necklace19.png" alt="Modern Geometric Gold Necklace" loading="lazy" decoding="async" width="274" height="448" />
-      </div>
-      <div class="gallery-item" onclick="openModal(19)">
-        <img src="../images/necklace20.png" alt="Royal Ruby and Diamond Collar" loading="lazy" decoding="async" width="339" height="521" />
-      </div>
-      <div class="gallery-item" onclick="openModal(20)">
-        <img src="../images/necklace21-web.webp" alt="Heritage-Inspired Chain with Medallion" loading="lazy" decoding="async" width="1280" height="1229" />
-      </div>
-      <div class="gallery-item" onclick="openModal(21)">
-        <img src="../images/necklace22-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="1280" height="1253" />
-      </div>
-      <div class="gallery-item" onclick="openModal(22)">
-        <img src="../images/necklace23-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="845" height="834" />
-      </div>
-      <div class="gallery-item" onclick="openModal(23)">
-        <img src="../images/necklace24-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="955" height="787" />
-      </div>
-      <div class="gallery-item" onclick="openModal(24)">
-        <img src="../images/necklace25-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="1189" height="1280" />
-      </div>
-      <div class="gallery-item" onclick="openModal(25)">
-        <img src="../images/necklace26-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="1280" height="1013" />
-      </div>
-      <div class="gallery-item" onclick="openModal(26)">
-        <img src="../images/necklace27-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="1280" height="1092" />
-      </div>
-      <div class="gallery-item" onclick="openModal(27)">
-        <img src="../images/necklace28-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="1280" height="1130" />
-      </div>
-      <div class="gallery-item" onclick="openModal(28)">
-        <img src="../images/necklace29-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="1130" height="1280" />
-      </div>
-      <div class="gallery-item" onclick="openModal(29)">
-        <img src="../images/necklace30-web.webp" alt="Luxury Multi-Gem Statement Piece" loading="lazy" decoding="async" width="1280" height="1250" />
-      </div>
-
-      <div class="gallery-item" onclick="openModal(30)"><img src="../images/cnc-new-02.webp" alt="Black bead gold mangalsutra with faceted ball pendant" loading="lazy" decoding="async" width="1024" height="1536" /></div>
-      <div class="gallery-item" onclick="openModal(31)"><img src="../images/cnc-new-03.webp" alt="Black bead two-tone mangalsutra with twin pendants" loading="lazy" decoding="async" width="1024" height="1536" /></div>
-      <div class="gallery-item" onclick="openModal(32)"><img src="../images/cnc-new-04.webp" alt="Gold fringe necklace with graduated chain drops" loading="lazy" decoding="async" width="1378" height="1142" /></div>
-      <div class="gallery-item" onclick="openModal(33)"><img src="../images/cnc-new-05.webp" alt="Layered gold and silver bead necklace" loading="lazy" decoding="async" width="1199" height="1312" /></div>
-      <div class="gallery-item" onclick="openModal(34)"><img src="../images/cnc-new-06.webp" alt="Gold fringe necklace and matching earrings" loading="lazy" decoding="async" width="1335" height="1178" /></div>
-      <div class="gallery-item" onclick="openModal(35)"><img src="../images/cnc-new-07.webp" alt="Three-strand two-tone bead necklace" loading="lazy" decoding="async" width="1235" height="1274" /></div>
-      <div class="gallery-item" onclick="openModal(36)"><img src="../images/cnc-new-12.webp" alt="Gold draped chain necklace with bead tassels" loading="lazy" decoding="async" width="1536" height="1024" /></div>
-      <div class="gallery-item" onclick="openModal(37)"><img src="../images/cnc-new-13.webp" alt="Gold beaded draped necklace with matching earrings" loading="lazy" decoding="async" width="1568" height="1003" /></div>
-      <div class="gallery-item" onclick="openModal(38)"><img src="../images/azza-necklace-034.webp" alt="Gold necklace with pendant 1" loading="lazy" decoding="async" width="1200" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(39)"><img src="../images/azza-necklace-035.webp" alt="Gold necklace with pendant 2" loading="lazy" decoding="async" width="1200" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(40)"><img src="../images/azza-necklace-036.webp" alt="Gold necklace with pendant 3" loading="lazy" decoding="async" width="1200" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(41)"><img src="../images/azza-necklace-037.webp" alt="Gold necklace with pendant 4" loading="lazy" decoding="async" width="1200" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(42)"><img src="../images/azza-necklace-038.webp" alt="Gold necklace with pendant 5" loading="lazy" decoding="async" width="1238" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(43)"><img src="../images/azza-necklace-039.webp" alt="Gold necklace with pendant 6" loading="lazy" decoding="async" width="1200" height="1600" /></div>
-      <div class="gallery-item" onclick="openModal(44)"><img src="../images/azza-necklace-040.webp" alt="Gold necklace with pendant 7" loading="lazy" decoding="async" width="1200" height="1600" /></div>
-    </div>
-  </section>
-
-  <!-- Modal -->
-  <div id="imageModal" class="modal">
-    <span class="close" onclick="closeModal()">&times;</span>
-    <div class="nav-arrow prev" onclick="changeImage(-1)">&#10094;</div>
-    <div class="nav-arrow next" onclick="changeImage(1)">&#10095;</div>
-    <img class="modal-content" id="modalImage" loading="lazy" decoding="async" />
-    <div class="image-counter">
-      <span id="currentImageNumber">1</span> / <span id="totalImages">45</span>
-    </div>
-  </div>
-
-  <!-- Footer -->
+  <main data-gallery="necklaces" class="catalog">
+    <header class="catalog-heading container">
+      <a class="catalog-back" href="../collections.html">← Collections</a>
+      <h1>Necklace Collection</h1>
+    </header>
+    <section class="container" data-gallery-results aria-label="Necklace Collection">
+<div class="catalog-block"><div class="catalog-grid">
+<a class="catalog-tile" href="../images/collections/gold-001.webp"><img src="../images/collections/gold-001.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-002.webp"><img src="../images/collections/gold-002.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-003.webp"><img src="../images/collections/gold-003.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-004.webp"><img src="../images/collections/gold-004.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-005.webp"><img src="../images/collections/gold-005.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-006.webp"><img src="../images/collections/gold-006.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-007.webp"><img src="../images/collections/gold-007.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-008.webp"><img src="../images/collections/gold-008.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-009.webp"><img src="../images/collections/gold-009.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-010.webp"><img src="../images/collections/gold-010.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-011.webp"><img src="../images/collections/gold-011.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-012.webp"><img src="../images/collections/gold-012.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-013.webp"><img src="../images/collections/gold-013.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-014.webp"><img src="../images/collections/gold-014.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-015.webp"><img src="../images/collections/gold-015.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-016.webp"><img src="../images/collections/gold-016.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-017.webp"><img src="../images/collections/gold-017.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-022.webp"><img src="../images/collections/gold-022.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-023.webp"><img src="../images/collections/gold-023.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-028.webp"><img src="../images/collections/gold-028.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-029.webp"><img src="../images/collections/gold-029.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-030.webp"><img src="../images/collections/gold-030.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-031.webp"><img src="../images/collections/gold-031.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-032.webp"><img src="../images/collections/gold-032.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-033.webp"><img src="../images/collections/gold-033.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-034.webp"><img src="../images/collections/gold-034.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-035.webp"><img src="../images/collections/gold-035.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-037.webp"><img src="../images/collections/gold-037.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-071.webp"><img src="../images/collections/gold-071.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-072.webp"><img src="../images/collections/gold-072.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-073.webp"><img src="../images/collections/gold-073.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-074.webp"><img src="../images/collections/gold-074.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-075.webp"><img src="../images/collections/gold-075.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-076.webp"><img src="../images/collections/gold-076.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/gold-077.webp"><img src="../images/collections/gold-077.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace1-web.webp"><img src="../images/collections/studio-necklace1-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace2-web.webp"><img src="../images/collections/studio-necklace2-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace3-web.webp"><img src="../images/collections/studio-necklace3-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace4-web.webp"><img src="../images/collections/studio-necklace4-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace5-web.webp"><img src="../images/collections/studio-necklace5-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace6-web.webp"><img src="../images/collections/studio-necklace6-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace7.webp"><img src="../images/collections/studio-necklace7.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace8-web.webp"><img src="../images/collections/studio-necklace8-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace9-web.webp"><img src="../images/collections/studio-necklace9-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace10-web.webp"><img src="../images/collections/studio-necklace10-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace11-web.webp"><img src="../images/collections/studio-necklace11-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace12.webp"><img src="../images/collections/studio-necklace12.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace13-web.webp"><img src="../images/collections/studio-necklace13-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace14.webp"><img src="../images/collections/studio-necklace14.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace15-web.webp"><img src="../images/collections/studio-necklace15-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace16.webp"><img src="../images/collections/studio-necklace16.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace17.webp"><img src="../images/collections/studio-necklace17.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace18.webp"><img src="../images/collections/studio-necklace18.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace19.webp"><img src="../images/collections/studio-necklace19.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace20.webp"><img src="../images/collections/studio-necklace20.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace21-web.webp"><img src="../images/collections/studio-necklace21-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace22-web.webp"><img src="../images/collections/studio-necklace22-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace23-web.webp"><img src="../images/collections/studio-necklace23-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace24-web.webp"><img src="../images/collections/studio-necklace24-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace25-web.webp"><img src="../images/collections/studio-necklace25-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace26-web.webp"><img src="../images/collections/studio-necklace26-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace27-web.webp"><img src="../images/collections/studio-necklace27-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace28-web.webp"><img src="../images/collections/studio-necklace28-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace29-web.webp"><img src="../images/collections/studio-necklace29-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-necklace30-web.webp"><img src="../images/collections/studio-necklace30-web.webp" alt="Gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-03-web.webp"><img src="../images/collections/studio-cnc-gallery-03-web.webp" alt="CNC-crafted gold chains" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-04-web.webp"><img src="../images/collections/studio-cnc-gallery-04-web.webp" alt="CNC-crafted gold necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-gallery-05-web.webp"><img src="../images/collections/studio-cnc-gallery-05-web.webp" alt="CNC-crafted gold necklace set" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-02.webp"><img src="../images/collections/studio-cnc-new-02.webp" alt="Black bead gold mangalsutra with faceted ball pendant" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-03.webp"><img src="../images/collections/studio-cnc-new-03.webp" alt="Black bead two-tone mangalsutra with twin pendants" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-04.webp"><img src="../images/collections/studio-cnc-new-04.webp" alt="Gold fringe necklace with graduated chain drops" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-05.webp"><img src="../images/collections/studio-cnc-new-05.webp" alt="Layered gold and silver bead necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-06.webp"><img src="../images/collections/studio-cnc-new-06.webp" alt="Gold fringe necklace and matching earrings" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-07.webp"><img src="../images/collections/studio-cnc-new-07.webp" alt="Three-strand two-tone bead necklace" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-12.webp"><img src="../images/collections/studio-cnc-new-12.webp" alt="Gold draped chain necklace with bead tassels" loading="lazy" decoding="async" /></a>
+<a class="catalog-tile" href="../images/collections/studio-cnc-new-13.webp"><img src="../images/collections/studio-cnc-new-13.webp" alt="Gold beaded draped necklace with matching earrings" loading="lazy" decoding="async" /></a>
+</div></div>
+    </section>
+    <dialog class="catalog-dialog" aria-label="Jewellery photo">
+      <button type="button" data-close aria-label="Close">×</button>
+      <button type="button" data-prev aria-label="Previous image">‹</button>
+      <img alt="" />
+      <button type="button" data-next aria-label="Next image">›</button>
+      <p aria-live="polite"></p>
+    </dialog>
+  </main>
   <footer class="footer">
     <div class="footer-inner">
     <!-- Social Icons -->
@@ -377,128 +155,6 @@
     <p class="footer-note">© 2025 Azza Jewels. All rights reserved.</p>
     </div>
   </footer>
-  
-  <script>
-    // Mobile navigation toggle
-    document.querySelector('.nav-toggle').addEventListener('click', ()=> {
-      document.querySelector('.nav-menu').classList.toggle('nav-menu_visible');
-    });
-
-    // Gallery modal functionality
-    const images = [
-      { src: '../images/necklace1-web.webp', alt: 'Elegant Filigree Chain Necklace' },
-      { src: '../images/necklace2-web.webp', alt: 'Diamond and Pearl Statement Necklace' },
-      { src: '../images/necklace3-web.webp', alt: 'Traditional Omani Gold Choker' },
-      { src: '../images/necklace4-web.webp', alt: 'Ruby and Gold Layered Necklace' },
-      { src: '../images/necklace5-web.webp', alt: 'Emerald Pendant Statement Piece' },
-      { src: '../images/necklace6-web.webp', alt: 'Intricate Gold Chain with Gemstones' },
-      { src: '../images/necklace7.png', alt: 'Multi-Strand Pearl and Gold Necklace' },
-      { src: '../images/necklace8-web.webp', alt: 'Vintage-Inspired Diamond Collar' },
-      { src: '../images/necklace9-web.webp', alt: 'Sapphire and Gold Pendant Necklace' },
-      { src: '../images/necklace10-web.webp', alt: 'Delicate Gold Chain with Geometric Pendant' },
-      { src: '../images/necklace11-web.webp', alt: 'Bold Statement Collar Necklace' },
-      { src: '../images/necklace12.png', alt: 'Bold Statement Collar Necklace' },
-      { src: '../images/necklace13-web.webp', alt: 'Bold Statement Collar Necklace' },
-      { src: '../images/necklace14.png', alt: 'Bold Statement Collar Necklace' },
-      { src: '../images/necklace15-web.webp', alt: 'Platinum and Diamond Tennis Necklace' },
-      { src: '../images/necklace16.png', alt: 'Baroque Pearl and Gold Statement' },
-      { src: '../images/necklace17.png', alt: 'Cascading Diamond Waterfall Necklace' },
-      { src: '../images/necklace18.png', alt: 'Antique-Style Filigree Choker' },
-      { src: '../images/necklace19.png', alt: 'Modern Geometric Gold Necklace' },
-      { src: '../images/necklace20.png', alt: 'Royal Ruby and Diamond Collar' },
-      { src: '../images/necklace21-web.webp', alt: 'Heritage-Inspired Chain with Medallion' },
-      { src: '../images/necklace22-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace23-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace24-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace25-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace26-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace27-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace28-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace29-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/necklace30-web.webp', alt: 'Luxury Multi-Gem Statement Piece' },
-      { src: '../images/cnc-new-02.webp', alt: 'Black bead gold mangalsutra with faceted ball pendant' },
-      { src: '../images/cnc-new-03.webp', alt: 'Black bead two-tone mangalsutra with twin pendants' },
-      { src: '../images/cnc-new-04.webp', alt: 'Gold fringe necklace with graduated chain drops' },
-      { src: '../images/cnc-new-05.webp', alt: 'Layered gold and silver bead necklace' },
-      { src: '../images/cnc-new-06.webp', alt: 'Gold fringe necklace and matching earrings' },
-      { src: '../images/cnc-new-07.webp', alt: 'Three-strand two-tone bead necklace' },
-      { src: '../images/cnc-new-12.webp', alt: 'Gold draped chain necklace with bead tassels' },
-      { src: '../images/cnc-new-13.webp', alt: 'Gold beaded draped necklace with matching earrings' },
-      { src: '../images/azza-necklace-034.webp', alt: 'Gold necklace with pendant 1' },
-      { src: '../images/azza-necklace-035.webp', alt: 'Gold necklace with pendant 2' },
-      { src: '../images/azza-necklace-036.webp', alt: 'Gold necklace with pendant 3' },
-      { src: '../images/azza-necklace-037.webp', alt: 'Gold necklace with pendant 4' },
-      { src: '../images/azza-necklace-038.webp', alt: 'Gold necklace with pendant 5' },
-      { src: '../images/azza-necklace-039.webp', alt: 'Gold necklace with pendant 6' },
-      { src: '../images/azza-necklace-040.webp', alt: 'Gold necklace with pendant 7' },
-    ];
-
-    let currentImageIndex = 0;
-
-    function openModal(index) {
-      currentImageIndex = index;
-      const modal = document.getElementById('imageModal');
-      const modalImg = document.getElementById('modalImage');
-      const currentNumber = document.getElementById('currentImageNumber');
-      
-      modal.classList.add('active');
-      modalImg.src = images[index].src;
-      modalImg.alt = images[index].alt;
-      currentNumber.textContent = index + 1;
-      
-      // Prevent body scrolling when modal is open
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeModal() {
-      const modal = document.getElementById('imageModal');
-      modal.classList.remove('active');
-      document.body.style.overflow = 'auto';
-    }
-
-    function changeImage(direction) {
-      currentImageIndex += direction;
-      
-      // Loop around if at the ends
-      if (currentImageIndex >= images.length) {
-        currentImageIndex = 0;
-      } else if (currentImageIndex < 0) {
-        currentImageIndex = images.length - 1;
-      }
-      
-      const modalImg = document.getElementById('modalImage');
-      const currentNumber = document.getElementById('currentImageNumber');
-      
-      modalImg.src = images[currentImageIndex].src;
-      modalImg.alt = images[currentImageIndex].alt;
-      modalImg.alt = images[currentImageIndex].alt;
-      currentNumber.textContent = currentImageIndex + 1;
-    }
-
-    // Close modal when clicking outside the image
-    document.getElementById('imageModal').addEventListener('click', function(e) {
-      if (e.target === this) {
-        closeModal();
-      }
-    });
-
-    // Keyboard navigation
-    document.addEventListener('keydown', function(e) {
-      const modal = document.getElementById('imageModal');
-      if (modal.classList.contains('active')) {
-        switch(e.key) {
-          case 'Escape':
-            closeModal();
-            break;
-          case 'ArrowLeft':
-            changeImage(-1);
-            break;
-          case 'ArrowRight':
-            changeImage(1);
-            break;
-        }
-      }
-    });
-  </script>
+  <script src="../scripts/gallery.js?v=5" defer></script>
 </body>
 </html>

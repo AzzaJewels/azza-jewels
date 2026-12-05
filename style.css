@@ -2907,3 +2907,66 @@ img { height: auto; }
     text-align: left;
   }
 }
+
+/* Keep the wordmark and tagline on the same visual measure. */
+.branding .site-title { font-size: 1.61rem; font-weight: 700; text-transform: uppercase; white-space: nowrap; }
+.branding .site-tagline { letter-spacing: .055em; white-space: nowrap; }
+.workshop-process { background: #f9f7f2; }
+.workshop-process h2 { margin-bottom: .6rem; }
+.workshop-process a { color: #795d29; text-decoration: underline; }
+.workshop-process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr)); gap: 2rem; margin-top: 1.5rem; }
+.manufacturing-steps { background: #fff; border: 1px solid #e8e0d2; border-radius: 12px; padding: clamp(1.2rem,3vw,2.2rem); }
+.manufacturing-steps h3 { font-size: 1.65rem; }
+.manufacturing-steps ol { margin: 1.1rem 0 0; padding-left: 1.6rem; }
+.manufacturing-steps li { padding-left: .25rem; margin: .85rem 0; }
+.manufacturing-steps li::marker { color: #795d29; font-weight: 700; }
+.manufacturing-steps h4 { margin-bottom: .18rem; font-size: 1.05rem; }
+@media (max-width: 560px) {
+  .branding .site-title { font-size: 1.28rem; }
+  .branding .site-tagline { font-size: .61rem; }
+}
+
+/* Size the subtitle to the typeset headline. */
+.oman-hero-lockup { display: grid; justify-items: center; }
+.hero-slider .oman-hero-lockup h1 { width: max-content; max-width: 100%; white-space: nowrap; font-size: clamp(1.8rem, 9.1vw, 5.4rem); }
+.hero-slider .oman-hero-lockup .oman-hero-subtitle { max-width: none; line-height: 1.4; }
+.oman-hero-subtitle span { display: inline-block; white-space: nowrap; }
+
+.cnc-examples { text-align: center; }
+.cnc-examples-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(.65rem,3vw,1.6rem); margin: 1.4rem 0 1.8rem; }
+.cnc-examples figure { margin: 0; border: 1px solid #e8e0d2; border-radius: 14px; background: white; overflow: hidden; }
+.cnc-examples img { display: block; width: 100%; height: auto; }
+.cnc-examples figcaption { padding: .8rem .4rem; border-top: 1px solid #eee7db; font-family: var(--font-serif); font-weight: 700; color: #392b19; }
+
+.workshop-process { background: linear-gradient(160deg, #f5eee2, #fcfaf5 60%, #f4ebdc); }
+.workshop-process h2 { font-size: clamp(1.85rem, 4vw, 2.9rem); }
+.workshop-process-grid { align-items: stretch; }
+.manufacturing-steps { padding: clamp(1.15rem,4vw,2.2rem); box-shadow: 0 12px 32px #4530150d; }
+.manufacturing-steps h3 { color: #352711; font-size: clamp(1.5rem,3vw,2rem); margin-bottom: .5rem; }
+.manufacturing-steps ol { list-style: none; counter-reset: process; margin: 1.5rem 0 0; padding: 0; }
+.manufacturing-steps li { position: relative; counter-increment: process; min-height: 3.2rem; margin: 0; padding: 0 0 1.45rem 3.5rem; }
+.manufacturing-steps li::before { content: counter(process, decimal-leading-zero); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 2.45rem; height: 2.45rem; border-radius: 50%; background: #f4e8cc; color: #684c1a; font-weight: 700; font-size: .77rem; }
+.manufacturing-steps li:not(:last-child)::after { content: ""; position: absolute; left: 1.2rem; top: 2.55rem; bottom: .2rem; width: 1px; background: #d5bd89; }
+.manufacturing-steps li:last-child { padding-bottom: 0; }
+.manufacturing-steps h4 { font-family: var(--font-serif); font-size: 1.18rem; line-height: 1.3; }
+.manufacturing-steps li p { color: #51463b; line-height: 1.55; }
+
+/* The workshop process */
+.workshop-process { background: #f4eee3; }
+.workshop-process-grid { gap: clamp(1.25rem,3vw,2.5rem); }
+.workshop-process .manufacturing-steps { overflow: hidden; padding: 0; border: 1px solid #ddd0b8; border-radius: 1.15rem; background: #fffcf7; box-shadow: 0 18px 45px #45301519; }
+.workshop-process .process-photo { margin: 0; background: #2e251d; }
+.process-photo img { display: block; width: 100%; height: clamp(200px,24vw,325px); object-fit: cover; object-position: center; }
+.process-content { padding: clamp(1.3rem,4vw,2.5rem); }
+.process-content h3 { font-size: clamp(1.65rem,3vw,2.45rem); }
+.process-content ol { margin-top: 1.65rem; }
+.process-content ol li { min-height: 4.4rem; padding-left: 4.2rem; padding-bottom: 1.65rem; }
+.process-content ol li::before { content: none; }
+.process-content ol li:not(:last-child)::after { left: 1.55rem; top: 3.2rem; bottom: .22rem; }
+.process-step-icon { position: absolute; top: 0; left: 0; display: grid; place-items: center; width: 3.1rem; height: 3.1rem; border: 1px solid #d7c399; border-radius: .8rem; color: #73551c; background: #f6ecd4; font-size: 1.45rem; line-height: 1; }
+.capability-page .workshop-process .manufacturing-steps { display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }
+.capability-page .workshop-process .process-photo img { height: 100%; min-height: 320px; }
+@media (max-width: 760px) {
+  .capability-page .workshop-process .manufacturing-steps { display: block; }
+  .capability-page .workshop-process .process-photo img { height: clamp(200px,50vw,300px); min-height: 0; }
+}

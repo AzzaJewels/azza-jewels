@@ -1,3 +1,13 @@
+# Open the updated website
+
+Extract the entire ZIP and open `index.html` inside `azza-jewels-updated-v7`.
+
+The original collection photographs are restored. The homepage Production Facility section includes the supplied daytime and nighttime photographs.
+
+To publish these source changes, replace the contents of the existing hosting folder with this folder's contents. Keep `index.html` at the deployed root.
+
+---
+
 # Azza Jewels — Official Website
 
 <p align="center">
@@ -90,3 +100,20 @@ info@azzajewels.com
 <p align="center">
 Crafted with precision and pride in Oman
 </p>
+
+## Upload collection photos
+
+After this version is published in the existing GitHub Pages repository, open
+`/admin/` on the Azza Jewels website. The uploader uses GitHub permissions.
+Give the editor write access to the existing repository. On the upload page,
+enter the repository URL and a fine-grained GitHub token for that repository
+with **Contents: Read and write**. GitHub requires a classic token for outside
+or repository collaborators. Use `public_repo` for public repositories or `repo`
+for private repositories if the repository permits classic tokens. If the site publishes from a branch other
+than the default branch, enter the publishing branch under **First-time setup**.
+
+Choose a collection, select up to 15 finished product photos, and click
+**Publish photos**. The uploader saves the photos and gallery index in one
+commit. GitHub Pages then deploys that commit using the site's current setup.
+The selected branch needs to allow editor commits. Preview the site through
+HTTP when working locally, since the gallery reads its photo index over HTTP.
