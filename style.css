@@ -2970,3 +2970,18 @@ img { height: auto; }
   .capability-page .workshop-process .manufacturing-steps { display: block; }
   .capability-page .workshop-process .process-photo img { height: clamp(200px,50vw,300px); min-height: 0; }
 }
+
+.process-film { background: #17130f; color: #fff5e4; }
+.process-film .container { max-width: 1100px; }
+.process-film h2 { color: inherit; font-size: clamp(1.8rem,4vw,3rem); margin-bottom: 1.2rem; }
+.process-film figure { margin: 0; }
+.process-film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 1px solid #79603a; border-radius: 12px; background: #17130f; }
+.process-film figcaption { margin-top: .7rem; color: #dfd0b8; font-size: .88rem; }
+
+.process-film { background: #fff; color: #221c18; }
+.process-film video { border-color: #e7ddcd; background: #fff; box-shadow: 0 12px 38px #3829130d; }
+.process-film figcaption { color: #61564a; }
+
+.process-film figure { max-width: 440px; margin-inline: auto; }
+.process-film video { aspect-ratio: 4 / 5; }
+.process-film figcaption { text-align: center; }

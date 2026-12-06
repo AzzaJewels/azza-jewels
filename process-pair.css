@@ -1,0 +1,14 @@
+
+.process-pair {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.4rem,3.5vw,3.5rem);align-items:center;background:#fff;border:1px solid #e4dcd0;border-radius:12px;padding:clamp(1.2rem,2.7vw,2.6rem);margin:1.5rem 0 2.5rem;color:#302c26}
+.process-pair h2,.process-pair h3 {font-size:clamp(1.4rem,2.3vw,2.25rem);margin:0 0 1rem;text-align:left}
+.process-chart ol {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:.18rem .65rem}
+.process-chart li {margin:0;padding:0}
+.process-chart button {width:100%;display:flex;align-items:baseline;gap:.55em;padding:.60em .45em;text-align:left;border:0;border-bottom:1px solid #ede9e0;background:transparent;font:inherit;font-size:.90rem;color:#413d35;cursor:pointer}
+.process-chart button span {font-size:.72em;color:#88724b;font-variant-numeric:tabular-nums}
+.process-chart button[aria-current=step] {background:#f1ece1;color:#342d1f;box-shadow:inset 2px 0 #9a7940}
+.process-chart button:hover,.process-chart button:focus-visible {background:#f8f5ee}
+.process-pair figure {margin:0;min-width:0}
+.process-pair video {width:100%;height:auto;aspect-ratio:4/5;max-height:78vh;object-fit:contain;display:block;background:#eeede8;border:1px solid #dfd9ce;border-radius:7px}
+.process-pair figcaption {margin:.65rem 0 0;color:#625b4e;font-size:.85rem}
+@media(max-width:760px){.process-pair{grid-template-columns:minmax(0,1fr);gap:1.15rem}.process-chart button{min-height:42px}.process-pair figure{order:2}}
+@media(max-width:380px){.process-chart ol{grid-template-columns:1fr}}
